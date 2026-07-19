@@ -18,6 +18,8 @@ This repository contains a complete, end-to-end Machine Learning project that pr
 
 ```text
 .
+├── docs/                                # Projects Docs directory
+│   └── Research_Paper_Machine_Learning.pdf
 ├── data/                                # Dataset directory
 │   └── textile_machine_data.csv
 ├── models/                              # Serialized ML models and scalers
